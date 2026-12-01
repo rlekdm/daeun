@@ -129,6 +129,17 @@ code
 - `code/frontend/src/contexts`: 로그인 상태, 알림 상태, 검색 상태 등 전역 상태를 관리합니다.
 - `code/docs`: 요구사항, API 명세, DB 스키마, ERD, 데이터 명세서를 보관합니다.
 
+## 프론트엔드 실행 방법
+
+```bash
+cd code/frontend
+npm install
+npm run dev     # http://localhost:5173
+npm run build   # 타입 검사 + 배포용 빌드
+```
+
+> 로고/배너 이미지(`hamalogo.png`, `hama_lowban1.jpg`)는 `code/frontend/public/`에 넣어야 화면에 보입니다.
+
 ## 참고 문서
 
 - `code/docs/requirements.md`: 프로젝트 구조 및 파일 작성 가이드
